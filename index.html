@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Nathania Valerie Calista | Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Poppins:wght@100..900&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-container": "#fadadd",
+                        "outline": "#807475",
+                        "surface-container-lowest": "#ffffff",
+                        "on-background": "#1c1b1b",
+                        "on-error": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "surface": "#fcf9f8",
+                        "on-primary-fixed": "#281719",
+                        "error-container": "#ffdad6",
+                        "tertiary": "#5d5f5f",
+                        "surface-container-highest": "#e5e2e1",
+                        "background": "#fcf9f8",
+                        "secondary-fixed-dim": "#d2bfe8",
+                        "on-primary-container": "#765e61",
+                        "secondary-container": "#e9d5ff",
+                        "on-secondary-container": "#6a5a7e",
+                        "on-tertiary-fixed": "#1a1c1c",
+                        "on-tertiary-fixed-variant": "#454747",
+                        "error": "#ba1a1a",
+                        "primary-fixed": "#fbdbde",
+                        "outline-variant": "#d2c3c4",
+                        "on-primary-fixed-variant": "#574144",
+                        "inverse-on-surface": "#f3f0ef",
+                        "secondary-fixed": "#eddcff",
+                        "on-surface": "#1c1b1b",
+                        "surface-container-high": "#eae7e7",
+                        "on-error-container": "#93000a",
+                        "on-secondary-fixed": "#221534",
+                        "on-tertiary": "#ffffff",
+                        "surface-variant": "#e5e2e1",
+                        "tertiary-container": "#e2e2e2",
+                        "surface-container": "#f0eded",
+                        "secondary": "#67587b",
+                        "surface-tint": "#70585b",
+                        "inverse-primary": "#debfc2",
+                        "tertiary-fixed-dim": "#c6c6c7",
+                        "surface-dim": "#dcd9d9",
+                        "primary-fixed-dim": "#debfc2",
+                        "on-tertiary-container": "#636464",
+                        "surface-container-low": "#f6f3f2",
+                        "on-surface-variant": "#4f4445",
+                        "on-primary": "#ffffff",
+                        "primary": "#70585b",
+                        "on-secondary-fixed-variant": "#4f4062",
+                        "tertiary-fixed": "#e2e2e2",
+                        "surface-bright": "#fcf9f8",
+                        "inverse-surface": "#313030"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "16px",
+                        "margin-desktop": "64px",
+                        "gutter": "24px",
+                        "unit": "8px",
+                        "container-max": "1280px",
+                        "section-gap": "120px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Poppins"],
+                        "caption": ["Inter"],
+                        "label-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-lg-mobile": ["Poppins"],
+                        "headline-lg": ["Poppins"],
+                        "headline-xl": ["Poppins"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["72px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                        "caption": ["12px", {"lineHeight": "1.4", "fontWeight": "400"}],
+                        "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-lg-mobile": ["28px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                        "headline-lg": ["32px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                        "headline-xl": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "500"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .scrapbook-mask {
+            mask-image: url('https://www.transparenttextures.com/patterns/paper-fibers.png');
+            clip-path: polygon(2% 0%, 98% 2%, 100% 95%, 95% 100%, 5% 98%, 0% 5%);
+        }
+        .washi-tape {
+            background-color: rgba(250, 218, 221, 0.6);
+            transform: rotate(-3deg);
+            box-shadow: 2px 2px 5px rgba(0,0,0,0.05);
+        }
+        .polaroid-tilt:hover {
+            transform: rotate(2deg) scale(1.02);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .grain-overlay {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            pointer-events: none;
+            z-index: 9999;
+            opacity: 0.03;
+            background-image: url("https://www.transparenttextures.com/patterns/felt.png");
+        }
+        .carousel-track {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md selection:bg-primary-container selection:text-primary overflow-x-hidden">
+<div class="grain-overlay"></div>
+<!-- Navigation Shell -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md shadow-sm">
+<div class="flex justify-between items-center px-6 md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="font-display-lg text-body-lg font-bold text-primary tracking-tight">
+                Nathania Valerie Calista
+            </div>
+<div class="hidden md:flex items-center gap-unit-4 font-body-md text-label-md">
+<a class="text-primary border-b-2 border-primary pb-1" href="#home">Home</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#about">About</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#skills">Skills</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#journey">Journey</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#showcase">Showcase</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#contact">Contact</a>
+</div>
+<a class="bg-primary text-on-primary px-unit-3 py-unit-1.5 rounded-full hover:opacity-80 transition-all duration-300 font-label-md" href="#contact">
+                Let's Connect
+            </a>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center justify-center pt-24 px-margin-mobile md:px-margin-desktop overflow-hidden" id="home">
+<div class="absolute inset-0 z-0">
+<div class="absolute top-1/4 left-10 w-64 h-64 bg-primary-container/30 rounded-full blur-3xl animate-pulse"></div>
+<div class="absolute bottom-1/4 right-10 w-96 h-96 bg-secondary-container/20 rounded-full blur-3xl animate-pulse" style="animation-delay: 2s;"></div>
+<!-- Scrapbook elements -->
+<div class="absolute top-20 right-20 opacity-20 transform rotate-12 hidden lg:block">
+<span class="material-symbols-outlined text-[120px] text-primary">auto_awesome</span>
+</div>
+<div class="absolute bottom-40 left-20 opacity-10 transform -rotate-12 hidden lg:block">
+<span class="material-symbols-outlined text-[200px] text-secondary">brush</span>
+</div>
+</div>
+<div class="relative z-10 max-w-4xl text-center space-y-unit-4">
+<div class="inline-block px-unit-2 py-unit-0.5 bg-primary-container text-on-primary-container font-label-md rounded-full mb-unit-2">
+                Halo! Saya
+            </div>
+<h1 class="font-display-lg text-display-lg text-primary md:text-[84px] leading-tight">
+                Nathania Valerie <br/> Calista
+            </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                Seorang siswi SMA yang sedang antusias menyelami dunia pengembangan web. Mari berpetualang bersama melalui kode dan kreativitas!
+            </p>
+<div class="flex flex-col md:flex-row items-center justify-center gap-gutter pt-unit-4">
+<a class="w-full md:w-auto bg-primary text-on-primary px-10 py-4 rounded-full font-label-md hover:scale-105 transition-transform" href="#about">
+                    About Me
+                </a>
+<a class="w-full md:w-auto border-2 border-outline-variant text-primary px-10 py-4 rounded-full font-label-md hover:bg-primary-container transition-colors" href="#showcase">
+                    My Projects
+                </a>
+</div>
+</div>
+</section>
+<!-- About Me Section -->
+<section class="py-section-gap bg-primary-container/40" id="about">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-section-gap items-center">
+<div class="relative group">
+<div class="absolute -top-4 -left-4 w-full h-full bg-white border border-outline-variant transform -rotate-2 group-hover:rotate-0 transition-transform duration-500"></div>
+<div class="relative bg-white p-unit-3 shadow-lg transform rotate-2 group-hover:rotate-0 transition-transform duration-500">
+<div class="w-full aspect-[4/5] bg-surface overflow-hidden scrapbook-mask">
+<img class="w-full h-full object-cover" data-alt="A cinematic, soft-lit profile portrait of a young Southeast Asian woman with a friendly, intelligent expression. She is in a minimalist, light-filled creative studio with subtle art supplies in the background. The aesthetic is clean, modern, and warm, dominated by soft pinks, creams, and natural wood tones, reflecting a peaceful and dedicated learning environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBJ3Bi5hgOTqgGB1-vuDgE1rVlRgoDCRJxKkltsB747SRrYNERVQlZoB6dbAcniL3Q7ydvpm_SBjFKGTwgJuDfBvcMoLDMtQ82wkQjn340E4rnpR_5A8-SeUPLfMy5z54AjCEmBcQ0h8D_IHMVvUps9x1905XAMPBKMYtl5L6c_cUlKsLAmPPotr237t0HkCBaG1lHLKz_xWf4MYgPR9BkvFQacANOJE3Ke0e2MQHwZ6PgdE1S--L2kA"/>
+</div>
+<div class="mt-unit-3 text-center">
+<div class="washi-tape h-8 w-32 mx-auto -mt-6 opacity-80"></div>
+<p class="font-display-lg text-primary mt-2">Personal Snapshot</p>
+</div>
+</div>
+</div>
+<div class="space-y-gutter">
+<div class="space-y-unit-2">
+<h2 class="font-headline-xl text-headline-xl text-primary">Tumbuh Bersama Kode</h2>
+<div class="w-24 h-1 bg-primary rounded-full"></div>
+</div>
+<p class="text-body-lg text-on-surface-variant leading-relaxed">
+                        Saat ini saya adalah siswi sekolah menengah yang memiliki ketertarikan mendalam pada teknologi. Perjalanan saya dimulai dari rasa penasaran bagaimana sebuah situs web dibangun, yang akhirnya membawa saya mempelajari HTML dan CSS.
+                    </p>
+<p class="text-body-lg text-on-surface-variant leading-relaxed">
+                        Bagi saya, pemrograman bukan hanya tentang mengetik kode, tapi tentang memecahkan masalah dan mengekspresikan kreativitas melalui kanvas digital.
+                    </p>
+<div class="flex flex-wrap gap-unit-2 pt-unit-2">
+<div class="flex items-center gap-2 bg-white px-4 py-2 rounded-full border border-primary-container shadow-sm">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1">code</span>
+<span class="font-label-md text-primary">HTML Explorer</span>
+</div>
+<div class="flex items-center gap-2 bg-white px-4 py-2 rounded-full border border-primary-container shadow-sm">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1">palette</span>
+<span class="font-label-md text-primary">CSS Stylist</span>
+</div>
+<div class="flex items-center gap-2 bg-white px-4 py-2 rounded-full border border-primary-container shadow-sm">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1">history_edu</span>
+<span class="font-label-md text-primary">Lifelong Learner</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Skills Section -->
+<section class="py-section-gap" id="skills">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop text-center">
+<h2 class="font-headline-xl text-headline-xl text-primary mb-section-gap">Peralatan Kreatif Saya</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- HTML Card -->
+<div class="bg-surface-container-low p-unit-4 rounded-xl border border-transparent hover:border-primary-container hover:bg-white hover:shadow-xl transition-all duration-500 group text-left polaroid-tilt">
+<div class="w-16 h-16 bg-primary-container rounded-lg flex items-center justify-center mb-unit-3 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary text-4xl">html</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg text-primary mb-unit-1">HTML5</h3>
+<p class="text-on-surface-variant">Membangun fondasi web yang kokoh dengan struktur semantik yang tepat.</p>
+</div>
+<!-- CSS Card -->
+<div class="bg-surface-container-low p-unit-4 rounded-xl border border-transparent hover:border-primary-container hover:bg-white hover:shadow-xl transition-all duration-500 group text-left polaroid-tilt">
+<div class="w-16 h-16 bg-primary-container rounded-lg flex items-center justify-center mb-unit-3 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary text-4xl">css</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg text-primary mb-unit-1">CSS3</h3>
+<p class="text-on-surface-variant">Menghidupkan tampilan dengan layout modern, warna, dan tipografi yang cantik.</p>
+</div>
+<!-- Responsive Card -->
+<div class="bg-surface-container-low p-unit-4 rounded-xl border border-transparent hover:border-primary-container hover:bg-white hover:shadow-xl transition-all duration-500 group text-left polaroid-tilt">
+<div class="w-16 h-16 bg-primary-container rounded-lg flex items-center justify-center mb-unit-3 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary text-4xl">devices</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg text-primary mb-unit-1">Responsive</h3>
+<p class="text-on-surface-variant">Memastikan setiap karya tampil sempurna di layar ponsel maupun desktop.</p>
+</div>
+<!-- Coming Soon JS -->
+<div class="relative bg-surface-variant/30 p-unit-4 rounded-xl border border-dashed border-outline-variant overflow-hidden text-left opacity-60 grayscale group">
+<div class="absolute inset-0 flex items-center justify-center z-10">
+<span class="bg-primary text-on-primary px-4 py-1 rounded-full font-label-md">Coming Soon</span>
+</div>
+<div class="w-16 h-16 bg-outline-variant/20 rounded-lg flex items-center justify-center mb-unit-3">
+<span class="material-symbols-outlined text-on-surface-variant text-4xl">javascript</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg text-on-surface-variant mb-unit-1">JavaScript</h3>
+<p class="text-on-surface-variant">Menambah interaksi dinamis dan logika ke dalam web.</p>
+</div>
+<!-- Coming Soon Git -->
+<div class="relative bg-surface-variant/30 p-unit-4 rounded-xl border border-dashed border-outline-variant overflow-hidden text-left opacity-60 grayscale group">
+<div class="absolute inset-0 flex items-center justify-center z-10">
+<span class="bg-primary text-on-primary px-4 py-1 rounded-full font-label-md">Coming Soon</span>
+</div>
+<div class="w-16 h-16 bg-outline-variant/20 rounded-lg flex items-center justify-center mb-unit-3">
+<span class="material-symbols-outlined text-on-surface-variant text-4xl">account_tree</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg text-on-surface-variant mb-unit-1">Git & GitHub</h3>
+<p class="text-on-surface-variant">Mengelola versi kode dan berkolaborasi dengan pengembang lain.</p>
+</div>
+<!-- Coming Soon Backend -->
+<div class="relative bg-surface-variant/30 p-unit-4 rounded-xl border border-dashed border-outline-variant overflow-hidden text-left opacity-60 grayscale group">
+<div class="absolute inset-0 flex items-center justify-center z-10">
+<span class="bg-primary text-on-primary px-4 py-1 rounded-full font-label-md">Coming Soon</span>
+</div>
+<div class="w-16 h-16 bg-outline-variant/20 rounded-lg flex items-center justify-center mb-unit-3">
+<span class="material-symbols-outlined text-on-surface-variant text-4xl">database</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg text-on-surface-variant mb-unit-1">Backend</h3>
+<p class="text-on-surface-variant">Memahami dunia server dan manajemen data yang kompleks.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Learning Journey Section -->
+<section class="py-section-gap bg-surface-container-lowest" id="journey">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<h2 class="font-headline-xl text-headline-xl text-primary text-center mb-section-gap">Langkah Demi Langkah</h2>
+<div class="relative space-y-12 before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-primary-container before:via-primary before:to-primary-container">
+<!-- Milestone 1 -->
+<div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+<div class="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-primary text-on-primary shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1">check</span>
+</div>
+<div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-4 rounded-xl border border-primary-container bg-white shadow-sm hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between space-x-2 mb-1">
+<div class="font-bold text-primary">Mengenal Struktur HTML</div>
+<time class="font-caption text-outline">Januari 2024</time>
+</div>
+<div class="text-on-surface-variant">Memulai dari nol dengan memahami tag-tag dasar untuk membentuk kerangka situs web.</div>
+</div>
+</div>
+<!-- Milestone 2 -->
+<div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+<div class="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-primary text-on-primary shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1">check</span>
+</div>
+<div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-4 rounded-xl border border-primary-container bg-white shadow-sm hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between space-x-2 mb-1">
+<div class="font-bold text-primary">Membuat Halaman Sederhana</div>
+<time class="font-caption text-outline">Februari 2024</time>
+</div>
+<div class="text-on-surface-variant">Menyusun proyek pertama: sebuah halaman biografi sederhana menggunakan HTML murni.</div>
+</div>
+</div>
+<!-- Milestone 3 -->
+<div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+<div class="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-primary text-on-primary shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1">check</span>
+</div>
+<div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-4 rounded-xl border border-primary-container bg-white shadow-sm hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between space-x-2 mb-1">
+<div class="font-bold text-primary">Belajar CSS & Warna</div>
+<time class="font-caption text-outline">Maret 2024</time>
+</div>
+<div class="text-on-surface-variant">Eksperimen dengan palet warna, tipografi, dan model kotak (box model) untuk estetika.</div>
+</div>
+</div>
+<!-- Milestone 4 -->
+<div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+<div class="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-primary text-on-primary shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1">sync</span>
+</div>
+<div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-4 rounded-xl border border-primary-container bg-white shadow-sm hover:shadow-md transition-shadow">
+<div class="flex items-center justify-between space-x-2 mb-1">
+<div class="font-bold text-primary">Layout Modern: Flexbox</div>
+<time class="font-caption text-outline">April 2024</time>
+</div>
+<div class="text-on-surface-variant">Menguasai sistem tata letak yang fleksibel dan efisien menggunakan CSS Flexbox.</div>
+</div>
+</div>
+<!-- Milestone 5 -->
+<div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+<div class="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-surface-container-high text-outline shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2">
+<span class="material-symbols-outlined text-sm">flag</span>
+</div>
+<div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-4 rounded-xl border border-dashed border-outline-variant bg-surface/50 text-outline-variant">
+<div class="flex items-center justify-between space-x-2 mb-1">
+<div class="font-bold">Responsive Design Mastery</div>
+<time class="font-caption">Upcoming</time>
+</div>
+<div class="text-on-surface-variant/50">Target berikutnya: Mempelajari Media Queries untuk kesempurnaan lintas perangkat.</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Showcase Section (Carousel) -->
+<section class="py-section-gap overflow-hidden" id="showcase">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<h2 class="font-headline-xl text-headline-xl text-primary text-center mb-section-gap">Etalase Karya</h2>
+<div class="relative">
+<div class="flex transition-transform duration-700 ease-out" id="carousel">
+<!-- Project 1 -->
+<div class="min-w-full md:min-w-[50%] lg:min-w-[33.33%] px-4">
+<div class="bg-white p-unit-3 rounded-xl border border-primary-container shadow-sm group">
+<div class="aspect-video bg-surface-variant rounded-lg overflow-hidden mb-unit-3">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A clean, minimalist personal profile webpage layout shown on a tablet screen. The design features a large portrait photo on the left and a well-structured biography section on the right. Soft pastel pink accents are used for headings and icons, against a crisp white and light grey background, showcasing precise HTML structure." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcMv35x28J74-oorIv5Sn52NlIub8K_RO_fu-Y0oQPlhsGjapwhgUZRkZRC7qOZpcKOPgigiLi8jdKDJSqPkV-5EgqNEgLnKKyH_jxAYhQ_0FsJrA03XIMXhpeQL4KrtZN_ZDcst8n8mjwa3AjkWIVLH8cMDRR8lDtfYCB_WTgVxRdjZWlZqEcaxN0xvNaCNW0O7AJbkLxc0uK-YLpmfZhQp02wXZbzgSi1CMdMjuwqGUuRs9cu0v94w"/>
+</div>
+<h3 class="font-headline-lg text-primary mb-1">Personal Profile HTML</h3>
+<p class="text-on-surface-variant text-body-md mb-unit-3">Kerangka dasar profil pribadi yang bersih dan mudah dinavigasi.</p>
+<button class="w-full py-2 bg-primary-container text-on-primary-container rounded-full font-label-md hover:bg-primary hover:text-on-primary transition-colors">Preview</button>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="min-w-full md:min-w-[50%] lg:min-w-[33.33%] px-4">
+<div class="bg-white p-unit-3 rounded-xl border border-primary-container shadow-sm group">
+<div class="aspect-video bg-surface-variant rounded-lg overflow-hidden mb-unit-3">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A sophisticated landing page design for a creative studio, displayed on a desktop monitor. The layout is balanced and spacious, with elegant typography and large, soft-focus imagery. Minimalist navigation and clear call-to-action buttons in soft lavender and pink tones dominate the aesthetic, highlighting advanced CSS styling." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmPQ_SRv02j6aqo1L5vg3uTXoacF2yx3NavTsyDOB1LN0VYSDzimzGhOnIHNI9w8n0BhutdjscjpRrg02w-ItUhBNL6eKJXTSn_ZXFKxDii2XKODAuWEVGoyyXVeUzrjNyXNhYD0vdm9Kt1bwuIB7I8PLdmVX82SNYH28rdQ1ZtITkWV8aXhoZkV_qnPSGsymJc0ZqjJN07cJ_VEEaeshButU7469CnQEo0YFj9JUWFZI2NE8Ac-Xwnw"/>
+</div>
+<h3 class="font-headline-lg text-primary mb-1">Simple Landing Page</h3>
+<p class="text-on-surface-variant text-body-md mb-unit-3">Halaman beranda estetik dengan fokus pada visual yang menenangkan.</p>
+<button class="w-full py-2 bg-primary-container text-on-primary-container rounded-full font-label-md hover:bg-primary hover:text-on-primary transition-colors">Preview</button>
+</div>
+</div>
+<!-- Project 3 -->
+<div class="min-w-full md:min-w-[50%] lg:min-w-[33.33%] px-4">
+<div class="bg-white p-unit-3 rounded-xl border border-primary-container shadow-sm group">
+<div class="aspect-video bg-surface-variant rounded-lg overflow-hidden mb-unit-3">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A set of responsive user profile cards displayed on multiple devices including a phone, tablet, and laptop. Each card adjusts perfectly to its container size, using flexible layout techniques. The design remains cohesive and elegant across all screens, with consistent pink-tinted shadows and rounded corners." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD70TYW7l3LIBbPNwmuwsNTSfXov0azBB9Bf-SEPRK2n2_tSHVMS3vQVv8JivU3U3vKuPdMMrcIDN1VbEXyMwo222vsE_Q6m2nqbBhHHTU5X-7fM_KPZUyrqdZMsxdKTaRGr_lJm678MrH-dOGcQU95UTn1NbaXApPUFjunYprw79fj4aIjO8zkI_ksqvUE9Q7UgcXVJq13WQmEA-35YcNwfatvzM_DcmhQtV5sINpwHojx1NrDRiPuDQ"/>
+</div>
+<h3 class="font-headline-lg text-primary mb-1">Responsive Card</h3>
+<p class="text-on-surface-variant text-body-md mb-unit-3">Komponen kartu yang beradaptasi dengan cantik di berbagai layar.</p>
+<button class="w-full py-2 bg-primary-container text-on-primary-container rounded-full font-label-md hover:bg-primary hover:text-on-primary transition-colors">Preview</button>
+</div>
+</div>
+</div>
+<!-- Controls -->
+<button class="absolute top-1/2 -left-4 -translate-y-1/2 w-12 h-12 bg-white rounded-full shadow-lg flex items-center justify-center text-primary hover:scale-110 transition-transform" onclick="moveCarousel(-1)">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="absolute top-1/2 -right-4 -translate-y-1/2 w-12 h-12 bg-white rounded-full shadow-lg flex items-center justify-center text-primary hover:scale-110 transition-transform" onclick="moveCarousel(1)">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Goals Section -->
+<section class="py-section-gap bg-secondary-container/20">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter items-center">
+<div class="space-y-unit-4">
+<h2 class="font-headline-xl text-headline-xl text-primary">Rencana Masa Depan</h2>
+<p class="text-body-lg text-on-surface-variant">Belajar tidak pernah berhenti. Berikut adalah fokus utama yang ingin saya taklukkan dalam beberapa bulan ke depan.</p>
+<div class="space-y-unit-3">
+<div class="flex items-center gap-4 p-4 bg-white rounded-xl shadow-sm border border-primary-container">
+<span class="w-12 h-12 flex items-center justify-center bg-primary-container rounded-lg text-primary font-bold">01</span>
+<div>
+<h4 class="font-bold text-primary">Mastering JavaScript</h4>
+<p class="text-caption text-on-surface-variant">Membangun logika aplikasi yang interaktif.</p>
+</div>
+</div>
+<div class="flex items-center gap-4 p-4 bg-white rounded-xl shadow-sm border border-primary-container">
+<span class="w-12 h-12 flex items-center justify-center bg-primary-container rounded-lg text-primary font-bold">02</span>
+<div>
+<h4 class="font-bold text-primary">UI/UX Design</h4>
+<p class="text-caption text-on-surface-variant">Memperdalam pemahaman tentang pengalaman pengguna.</p>
+</div>
+</div>
+<div class="flex items-center gap-4 p-4 bg-white rounded-xl shadow-sm border border-primary-container">
+<span class="w-12 h-12 flex items-center justify-center bg-primary-container rounded-lg text-primary font-bold">03</span>
+<div>
+<h4 class="font-bold text-primary">React Framework</h4>
+<p class="text-caption text-on-surface-variant">Meningkatkan produktivitas dengan komponen modern.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="relative hidden lg:block">
+<div class="absolute inset-0 bg-primary opacity-5 rounded-3xl -rotate-3"></div>
+<div class="relative bg-white p-8 rounded-3xl border border-outline-variant shadow-xl">
+<span class="material-symbols-outlined text-primary text-6xl mb-4">rocket_launch</span>
+<blockquote class="text-display-lg text-headline-lg italic text-primary leading-tight">
+                            "Coding is my way to build something beautiful out of thin air."
+                        </blockquote>
+<div class="mt-8 flex items-center gap-4">
+<div class="w-12 h-12 bg-primary-container rounded-full"></div>
+<div class="font-label-md text-primary">Nathania V. C.</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-section-gap" id="contact">
+<div class="max-w-3xl mx-auto px-margin-mobile text-center space-y-gutter">
+<h2 class="font-headline-xl text-headline-xl text-primary">Mari Terhubung!</h2>
+<p class="text-body-lg text-on-surface-variant">Ada ide proyek yang menarik atau hanya ingin bertegur sapa? Saya sangat terbuka untuk berkolaborasi dan belajar hal baru.</p>
+<div class="flex flex-wrap justify-center gap-unit-3">
+<a class="flex items-center gap-3 bg-surface-container-low px-6 py-3 rounded-full hover:bg-primary-container transition-colors group" href="#">
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform">mail</span>
+<span class="font-label-md">Email</span>
+</a>
+<a class="flex items-center gap-3 bg-surface-container-low px-6 py-3 rounded-full hover:bg-primary-container transition-colors group" href="#">
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform">photo_camera</span>
+<span class="font-label-md">Instagram</span>
+</a>
+<a class="flex items-center gap-3 bg-surface-container-low px-6 py-3 rounded-full hover:bg-primary-container transition-colors group" href="#">
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform">code</span>
+<span class="font-label-md">GitHub</span>
+</a>
+<a class="flex items-center gap-3 bg-surface-container-low px-6 py-3 rounded-full hover:bg-primary-container transition-colors group" href="#">
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform">work</span>
+<span class="font-label-md">LinkedIn</span>
+</a>
+</div>
+<button class="mt-gutter inline-flex items-center gap-3 bg-primary text-on-primary px-12 py-5 rounded-full font-headline-lg shadow-xl hover:scale-105 hover:shadow-2xl transition-all">
+                Contact Me
+                <span class="material-symbols-outlined">send</span>
+</button>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full py-section-gap bg-surface-container-low dark:bg-surface-dim">
+<div class="flex flex-col items-center gap-unit-4 px-margin-desktop text-center">
+<div class="font-display-lg text-body-md text-primary">Nathania Valerie Calista</div>
+<div class="flex gap-unit-4">
+<a class="text-outline hover:text-primary transition-colors" href="#">Instagram</a>
+<a class="text-outline hover:text-primary transition-colors" href="#">LinkedIn</a>
+<a class="text-outline hover:text-primary transition-colors" href="#">Email</a>
+</div>
+<div class="font-caption text-caption text-on-surface mt-unit-4">
+                © 2024 Nathania Valerie Calista. Designed with a touch of scrapbook magic.
+            </div>
+</div>
+</footer>
+<script>
+        let currentSlide = 0;
+        const carousel = document.getElementById('carousel');
+        const slides = carousel.children;
+        const totalSlides = slides.length;
+
+        function moveCarousel(direction) {
+            const itemsVisible = window.innerWidth >= 1024 ? 3 : (window.innerWidth >= 768 ? 2 : 1);
+            const maxSlide = totalSlides - itemsVisible;
+            
+            currentSlide += direction;
+            if (currentSlide < 0) currentSlide = 0;
+            if (currentSlide > maxSlide) currentSlide = maxSlide;
+
+            const percentage = -(currentSlide * (100 / itemsVisible));
+            carousel.style.transform = `translateX(${percentage}%)`;
+        }
+
+        // Handle window resize for carousel responsiveness
+        window.addEventListener('resize', () => {
+            currentSlide = 0;
+            carousel.style.transform = `translateX(0)`;
+        });
+
+        // Intersection Observer for fade-in effects
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+            observer.observe(section);
+        });
+    </script>
+</body></html>
