@@ -1,0 +1,1169 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Nathania Valerie Calista | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries">
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#70585b",
+                        "primary-container": "#fadadd",
+                        "primary-fixed": "#fbdbde",
+                        "primary-fixed-dim": "#debfc2",
+                        "on-primary": "#ffffff",
+                        "on-primary-container": "#765e61",
+                        "on-primary-fixed": "#281719",
+                        "on-primary-fixed-variant": "#574144",
+                        secondary: "#67587b",
+                        "secondary-container": "#e9d5ff",
+                        "secondary-fixed": "#eddcff",
+                        "secondary-fixed-dim": "#d2bfe8",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-container": "#6a5a7e",
+                        "on-secondary-fixed": "#221534",
+                        "on-secondary-fixed-variant": "#4f4062",
+                        tertiary: "#5d5f5f",
+                        "tertiary-container": "#e2e2e2",
+                        "tertiary-fixed": "#e2e2e2",
+                        "tertiary-fixed-dim": "#c6c6c7",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-container": "#636464",
+                        "on-tertiary-fixed": "#1a1c1c",
+                        "on-tertiary-fixed-variant": "#454747",
+                        error: "#ba1a1a",
+                        "error-container": "#ffdad6",
+                        "on-error": "#ffffff",
+                        "on-error-container": "#93000a",
+                        background: "#fcf9f8",
+                        surface: "#fcf9f8",
+                        "surface-dim": "#dcd9d9",
+                        "surface-bright": "#fcf9f8",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-low": "#f6f3f2",
+                        "surface-container": "#f0eded",
+                        "surface-container-high": "#eae7e7",
+                        "surface-container-highest": "#e5e2e1",
+                        "on-surface": "#1c1b1b",
+                        "on-surface-variant": "#4f4445",
+                        "surface-variant": "#e5e2e1",
+                        outline: "#807475",
+                        "outline-variant": "#d2c3c4",
+                        "inverse-surface": "#313030",
+                        "inverse-on-surface": "#f3f0ef",
+                        "inverse-primary": "#debfc2",
+                        "surface-tint": "#70585b",
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.25rem",
+                        lg: "0.5rem",
+                        xl: "0.75rem",
+                        "2xl": "1rem",
+                        "3xl": "1.5rem",
+                        full: "9999px",
+                    },
+                    spacing: {
+                        "margin-mobile": "16px",
+                        "margin-desktop": "64px",
+                        gutter: "24px",
+                        unit: "8px",
+                        "container-max": "1280px",
+                        "section-gap": "120px",
+                    },
+                    fontFamily: {
+                        display: ["Poppins", "sans-serif"],
+                        body: ["Inter", "sans-serif"],
+                    },
+                    fontSize: {
+                        "display-lg": ["72px", { lineHeight: "1.1", letterSpacing: "-0.02em", fontWeight: "600" }],
+                        "display-md": ["48px", { lineHeight: "1.2", letterSpacing: "-0.01em", fontWeight: "600" }],
+                        "display-sm": ["36px", { lineHeight: "1.2", fontWeight: "600" }],
+                        "headline-xl": ["48px", { lineHeight: "1.2", letterSpacing: "-0.01em", fontWeight: "500" }],
+                        "headline-lg": ["32px", { lineHeight: "1.3", fontWeight: "500" }],
+                        "headline-md": ["28px", { lineHeight: "1.3", fontWeight: "500" }],
+                        "headline-sm": ["24px", { lineHeight: "1.4", fontWeight: "500" }],
+                        "body-lg": ["18px", { lineHeight: "1.6", fontWeight: "400" }],
+                        "body-md": ["16px", { lineHeight: "1.6", fontWeight: "400" }],
+                        "body-sm": ["14px", { lineHeight: "1.6", fontWeight: "400" }],
+                        "label-lg": ["14px", { lineHeight: "1.2", letterSpacing: "0.05em", fontWeight: "500" }],
+                        "label-md": ["12px", { lineHeight: "1.2", letterSpacing: "0.05em", fontWeight: "500" }],
+                        caption: ["12px", { lineHeight: "1.4", fontWeight: "400" }],
+                    },
+                    animation: {
+                        "float": "float 6s ease-in-out infinite",
+                        "float-delay": "float 6s ease-in-out 2s infinite",
+                        "pulse-slow": "pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite",
+                        "shimmer": "shimmer 2s linear infinite",
+                        "fade-up": "fadeUp 0.8s ease-out forwards",
+                    },
+                    keyframes: {
+                        float: {
+                            "0%, 100%": { transform: "translateY(0px) rotate(0deg)" },
+                            "50%": { transform: "translateY(-20px) rotate(2deg)" },
+                        },
+                        shimmer: {
+                            "0%": { backgroundPosition: "-200% 0" },
+                            "100%": { backgroundPosition: "200% 0" },
+                        },
+                        fadeUp: {
+                            "0%": { opacity: "0", transform: "translateY(20px)" },
+                            "100%": { opacity: "1", transform: "translateY(0)" },
+                        },
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        /* ── Reset & base ── */
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #fcf9f8;
+            color: #1c1b1b;
+            overflow-x: hidden;
+        }
+
+        /* ── Material Icons ── */
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            line-height: 1;
+            display: inline-block;
+        }
+        .material-symbols-outlined.filled {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        /* ── Grain overlay ── */
+        .grain-overlay {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 9999;
+            opacity: 0.025;
+            background-image: url("https://www.transparenttextures.com/patterns/felt.png");
+        }
+
+        /* ── Scrapbook effects ── */
+        .washi-tape {
+            background: rgba(250, 218, 221, 0.65);
+            box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.06);
+            transform: rotate(-2deg);
+            border-radius: 2px;
+        }
+        .polaroid {
+            background: #fff;
+            padding: 12px 12px 20px;
+            border-radius: 4px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06), 0 1px 4px rgba(0, 0, 0, 0.04);
+            transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.4s ease;
+        }
+        .polaroid:hover {
+            transform: rotate(1deg) scale(1.02);
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.10);
+        }
+        .polaroid-tilt {
+            transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.4s ease;
+        }
+        .polaroid-tilt:hover {
+            transform: rotate(1.5deg) scale(1.02);
+        }
+
+        /* ── Clip-path masks ── */
+        .clip-scrapbook {
+            clip-path: polygon(0% 2%, 98% 0%, 100% 95%, 95% 100%, 2% 98%, 0% 5%);
+        }
+        .clip-scrapbook-sm {
+            clip-path: polygon(0% 1%, 99% 0%, 100% 96%, 96% 100%, 1% 98%, 0% 4%);
+        }
+
+        /* ── Hero floating shapes ── */
+        .hero-blob {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            opacity: 0.35;
+            pointer-events: none;
+            animation: float 8s ease-in-out infinite;
+        }
+        .hero-blob:nth-child(1) {
+            width: 300px;
+            height: 300px;
+            background: #fadadd;
+            top: 10%;
+            left: -5%;
+            animation-delay: 0s;
+        }
+        .hero-blob:nth-child(2) {
+            width: 400px;
+            height: 400px;
+            background: #e9d5ff;
+            bottom: 10%;
+            right: -8%;
+            animation-delay: 3s;
+        }
+        .hero-blob:nth-child(3) {
+            width: 200px;
+            height: 200px;
+            background: #fbdbde;
+            top: 50%;
+            left: 60%;
+            animation-delay: 1.5s;
+            opacity: 0.2;
+        }
+
+        @media (max-width: 768px) {
+            .hero-blob:nth-child(1) {
+                width: 180px;
+                height: 180px;
+                top: 5%;
+                left: -15%;
+            }
+            .hero-blob:nth-child(2) {
+                width: 220px;
+                height: 220px;
+                bottom: 5%;
+                right: -15%;
+            }
+            .hero-blob:nth-child(3) {
+                display: none;
+            }
+        }
+
+        /* ── Floating icons ── */
+        .float-icon {
+            animation: float 7s ease-in-out infinite;
+            opacity: 0.08;
+            pointer-events: none;
+            user-select: none;
+        }
+        .float-icon:nth-child(2) {
+            animation-delay: 2.5s;
+            opacity: 0.06;
+        }
+        .float-icon:nth-child(3) {
+            animation-delay: 4.5s;
+            opacity: 0.10;
+        }
+
+        /* ── Carousel ── */
+        .carousel-track {
+            display: flex;
+            transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            will-change: transform;
+        }
+        .carousel-slide {
+            flex: 0 0 100%;
+            padding: 0 12px;
+        }
+        @media (min-width: 768px) {
+            .carousel-slide {
+                flex: 0 0 50%;
+            }
+        }
+        @media (min-width: 1024px) {
+            .carousel-slide {
+                flex: 0 0 33.333%;
+            }
+        }
+
+        /* ── Navbar mobile menu ── */
+        .mobile-menu {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.3s ease, padding 0.3s ease;
+            opacity: 0;
+            padding: 0 16px;
+        }
+        .mobile-menu.open {
+            max-height: 400px;
+            opacity: 1;
+            padding: 16px 16px 24px;
+        }
+
+        /* ── Timeline connector ── */
+        .timeline-line {
+            position: absolute;
+            left: 19px;
+            top: 28px;
+            bottom: 28px;
+            width: 2px;
+            background: linear-gradient(to bottom, #fadadd, #debfc2, #fadadd);
+            transform: translateX(-50%);
+        }
+        @media (min-width: 768px) {
+            .timeline-line {
+                left: 50%;
+            }
+        }
+
+        /* ── Skill bar ── */
+        .skill-bar-track {
+            width: 100%;
+            height: 6px;
+            background: #e5e2e1;
+            border-radius: 9999px;
+            overflow: hidden;
+            margin-top: 6px;
+        }
+        .skill-bar-fill {
+            height: 100%;
+            border-radius: 9999px;
+            background: linear-gradient(90deg, #fadadd, #debfc2);
+            transition: width 1.2s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            width: 0%;
+        }
+        .skill-bar-fill.animate {
+            width: var(--fill);
+        }
+
+        /* ── Scroll progress ── */
+        .scroll-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 3px;
+            background: linear-gradient(90deg, #70585b, #debfc2);
+            z-index: 99999;
+            width: 0%;
+            transition: width 0.1s linear;
+        }
+
+        /* ── Section fade-up (JS will add class) ── */
+        .fade-section {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+        .fade-section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ── Dark mode overrides (light mode is default) ── */
+        .dark .bg-surface {
+            background: #1c1b1b;
+        }
+        .dark .bg-surface-container-low {
+            background: #2a2828;
+        }
+        .dark .bg-surface-container-lowest {
+            background: #1c1b1b;
+        }
+        .dark .bg-white {
+            background: #2a2828;
+        }
+        .dark .border-primary-container {
+            border-color: #3d2e30;
+        }
+        .dark .text-on-surface {
+            color: #f3f0ef;
+        }
+        .dark .text-on-surface-variant {
+            color: #c5b6b7;
+        }
+        .dark .text-primary {
+            color: #debfc2;
+        }
+        .dark .text-outline {
+            color: #9a8a8b;
+        }
+        .dark .text-outline-variant {
+            color: #5e4f50;
+        }
+        .dark .bg-primary-container\/40 {
+            background: rgba(250, 218, 221, 0.08);
+        }
+        .dark .bg-secondary-container\/20 {
+            background: rgba(233, 213, 255, 0.06);
+        }
+        .dark .bg-surface-variant\/30 {
+            background: rgba(229, 226, 225, 0.06);
+        }
+        .dark .shadow-sm {
+            box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+        }
+        .dark .shadow-lg {
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+        }
+        .dark .shadow-xl {
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+        }
+        .dark .polaroid {
+            background: #2a2828;
+        }
+        .dark .grain-overlay {
+            opacity: 0.04;
+        }
+        .dark .border-outline-variant {
+            border-color: #3d3233;
+        }
+        .dark .bg-surface\/80 {
+            background: rgba(28, 27, 27, 0.85);
+        }
+        .dark .washi-tape {
+            background: rgba(250, 218, 221, 0.20);
+        }
+
+        /* ── Misc ── */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        /* ── Responsive fine-tune ── */
+        @media (max-width: 640px) {
+            .text-display-lg {
+                font-size: 40px !important;
+            }
+            .text-headline-xl {
+                font-size: 32px !important;
+            }
+            .text-headline-lg {
+                font-size: 24px !important;
+            }
+            .text-body-lg {
+                font-size: 16px !important;
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-surface text-on-surface font-body antialiased">
+
+    <!-- ─── Grain Overlay ─── -->
+    <div class="grain-overlay"></div>
+
+    <!-- ─── Scroll Progress ─── -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- ─── Navigation ─── -->
+    <nav class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl shadow-sm transition-colors duration-300" id="navbar">
+        <div class="max-w-container-max mx-auto px-4 md:px-margin-desktop">
+            <div class="flex items-center justify-between h-16 md:h-20">
+                <!-- Logo -->
+                <a href="#home" class="font-display text-body-md font-bold text-primary tracking-tight hover:opacity-80 transition">
+                    Nathania<span class="font-light">.</span>
+                </a>
+
+                <!-- Desktop nav -->
+                <div class="hidden md:flex items-center gap-6 lg:gap-8 text-body-sm font-medium">
+                    <a href="#home" class="text-primary border-b-2 border-primary pb-1">Home</a>
+                    <a href="#about" class="text-on-surface-variant hover:text-primary transition-colors pb-1 border-b-2 border-transparent hover:border-primary">About</a>
+                    <a href="#skills" class="text-on-surface-variant hover:text-primary transition-colors pb-1 border-b-2 border-transparent hover:border-primary">Skills</a>
+                    <a href="#journey" class="text-on-surface-variant hover:text-primary transition-colors pb-1 border-b-2 border-transparent hover:border-primary">Journey</a>
+                    <a href="#showcase" class="text-on-surface-variant hover:text-primary transition-colors pb-1 border-b-2 border-transparent hover:border-primary">Showcase</a>
+                    <a href="#contact" class="text-on-surface-variant hover:text-primary transition-colors pb-1 border-b-2 border-transparent hover:border-primary">Contact</a>
+                </div>
+
+                <!-- Right actions -->
+                <div class="flex items-center gap-3">
+                    <!-- Dark mode toggle -->
+                    <button id="themeToggle" class="w-9 h-9 rounded-full bg-surface-container-low hover:bg-primary-container transition-colors flex items-center justify-center text-on-surface-variant hover:text-primary" aria-label="Toggle theme">
+                        <span class="material-symbols-outlined text-xl" id="themeIcon">dark_mode</span>
+                    </button>
+
+                    <!-- CTA -->
+                    <a href="#contact" class="hidden sm:inline-flex bg-primary text-on-primary px-5 py-2 rounded-full text-label-md hover:opacity-85 transition-all hover:scale-105 font-medium">
+                        Let's Connect
+                    </a>
+
+                    <!-- Mobile hamburger -->
+                    <button id="menuToggle" class="md:hidden w-9 h-9 rounded-full bg-surface-container-low hover:bg-primary-container transition-colors flex items-center justify-center text-on-surface-variant" aria-label="Toggle menu">
+                        <span class="material-symbols-outlined text-2xl" id="menuIcon">menu</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile menu -->
+            <div class="mobile-menu md:hidden" id="mobileMenu">
+                <div class="flex flex-col gap-3 pb-2">
+                    <a href="#home" class="text-on-surface font-medium py-2 px-3 rounded-lg hover:bg-primary-container transition-colors">Home</a>
+                    <a href="#about" class="text-on-surface-variant py-2 px-3 rounded-lg hover:bg-primary-container transition-colors">About</a>
+                    <a href="#skills" class="text-on-surface-variant py-2 px-3 rounded-lg hover:bg-primary-container transition-colors">Skills</a>
+                    <a href="#journey" class="text-on-surface-variant py-2 px-3 rounded-lg hover:bg-primary-container transition-colors">Journey</a>
+                    <a href="#showcase" class="text-on-surface-variant py-2 px-3 rounded-lg hover:bg-primary-container transition-colors">Showcase</a>
+                    <a href="#contact" class="text-on-surface-variant py-2 px-3 rounded-lg hover:bg-primary-container transition-colors">Contact</a>
+                    <a href="#contact" class="mt-2 bg-primary text-on-primary text-center py-3 rounded-full font-medium hover:opacity-85 transition">Let's Connect</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ─── HERO ─── -->
+    <section class="relative min-h-screen flex items-center justify-center pt-20 px-4 md:px-margin-desktop overflow-hidden" id="home">
+        <!-- Background blobs -->
+        <div class="hero-blob"></div>
+        <div class="hero-blob"></div>
+        <div class="hero-blob"></div>
+
+        <!-- Floating icons -->
+        <div class="float-icon absolute top-24 right-12 lg:right-24 text-[100px] lg:text-[160px] text-primary/20 select-none hidden sm:block">
+            <span class="material-symbols-outlined">auto_awesome</span>
+        </div>
+        <div class="float-icon absolute bottom-20 left-8 lg:left-20 text-[120px] lg:text-[200px] text-secondary/20 select-none hidden sm:block">
+            <span class="material-symbols-outlined">brush</span>
+        </div>
+        <div class="float-icon absolute top-1/3 left-1/2 -translate-x-1/2 text-[80px] lg:text-[120px] text-primary/10 select-none hidden md:block">
+            <span class="material-symbols-outlined">code</span>
+        </div>
+
+        <!-- Content -->
+        <div class="relative z-10 max-w-4xl text-center space-y-5">
+            <div class="inline-block px-4 py-1.5 bg-primary-container text-on-primary-container text-label-md rounded-full font-medium animate-fade-up" style="animation-delay:0.1s;">
+                ✦ Halo! Saya
+            </div>
+
+            <h1 class="font-display text-display-lg text-primary leading-[1.08] tracking-tight animate-fade-up" style="animation-delay:0.2s;">
+                Nathania Valerie<br />
+                <span class="text-on-surface">Calista</span>
+            </h1>
+
+            <p class="text-body-lg text-on-surface-variant max-w-2xl mx-auto leading-relaxed animate-fade-up" style="animation-delay:0.35s;">
+                Seorang siswi SMA yang sedang antusias menyelami dunia pengembangan web.
+                Mari berpetualang bersama melalui kode dan kreativitas!
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4 animate-fade-up" style="animation-delay:0.5s;">
+                <a href="#about" class="w-full sm:w-auto bg-primary text-on-primary px-10 py-4 rounded-full font-medium hover:shadow-lg hover:scale-105 transition-all duration-300">
+                    About Me
+                </a>
+                <a href="#showcase" class="w-full sm:w-auto border-2 border-outline-variant text-primary px-10 py-4 rounded-full font-medium hover:bg-primary-container hover:border-primary-container transition-all duration-300">
+                    My Projects
+                </a>
+            </div>
+
+            <!-- Scroll indicator -->
+            <div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce hidden md:block">
+                <span class="material-symbols-outlined text-outline text-3xl">expand_more</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── ABOUT ─── -->
+    <section class="py-section-gap bg-primary-container/40 fade-section" id="about">
+        <div class="max-w-container-max mx-auto px-4 md:px-margin-desktop">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-section-gap items-center">
+
+                <!-- Image -->
+                <div class="relative group order-2 lg:order-1">
+                    <div class="absolute -top-4 -left-4 w-full h-full bg-white border border-outline-variant/40 rounded-2xl transform -rotate-2 group-hover:rotate-0 transition-transform duration-500"></div>
+                    <div class="relative polaroid transform rotate-1 group-hover:rotate-0 transition-transform duration-500">
+                        <div class="w-full aspect-[4/5] bg-surface overflow-hidden rounded-lg clip-scrapbook-sm">
+                            <img class="w-full h-full object-cover" data-alt="A cinematic, soft-lit profile portrait of a young Southeast Asian woman with a friendly, intelligent expression. She is in a minimalist, light-filled creative studio with subtle art supplies in the background. The aesthetic is clean, modern, and warm, dominated by soft pinks, creams, and natural wood tones, reflecting a peaceful and dedicated learning environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBJ3Bi5hgOTqgGB1-vuDgE1rVlRgoDCRJxKkltsB747SRrYNERVQlZoB6dbAcniL3Q7ydvpm_SBjFKGTwgJuDfBvcMoLDMtQ82wkQjn340E4rnpR_5A8-SeUPLfMy5z54AjCEmBcQ0h8D_IHMVvUps9x1905XAMPBKMYtl5L6c_cUlKsLAmPPotr237t0HkCBaG1lHLKz_xWf4MYgPR9BkvFQacANOJE3Ke0e2MQHwZ6PgdE1S--L2kA" />
+                        </div>
+                        <div class="mt-3 text-center">
+                            <div class="washi-tape h-8 w-32 mx-auto -mt-5 opacity-80"></div>
+                            <p class="font-display text-primary text-sm mt-2 font-medium tracking-wide">✦ Personal Snapshot</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Text -->
+                <div class="space-y-6 order-1 lg:order-2">
+                    <div class="space-y-2">
+                        <h2 class="font-display text-headline-xl text-primary">Tumbuh Bersama Kode</h2>
+                        <div class="w-20 h-1 bg-primary rounded-full"></div>
+                    </div>
+                    <p class="text-body-lg text-on-surface-variant leading-relaxed">
+                        Saat ini saya adalah siswi sekolah menengah yang memiliki ketertarikan mendalam pada teknologi.
+                        Perjalanan saya dimulai dari rasa penasaran bagaimana sebuah situs web dibangun,
+                        yang akhirnya membawa saya mempelajari HTML dan CSS.
+                    </p>
+                    <p class="text-body-lg text-on-surface-variant leading-relaxed">
+                        Bagi saya, pemrograman bukan hanya tentang mengetik kode, tapi tentang memecahkan masalah
+                        dan mengekspresikan kreativitas melalui kanvas digital.
+                    </p>
+                    <div class="flex flex-wrap gap-3 pt-2">
+                        <div class="flex items-center gap-2 bg-white/80 dark:bg-surface-container-low px-4 py-2 rounded-full border border-primary-container/50 shadow-sm">
+                            <span class="material-symbols-outlined text-primary filled text-xl">code</span>
+                            <span class="text-label-md text-primary font-medium">HTML Explorer</span>
+                        </div>
+                        <div class="flex items-center gap-2 bg-white/80 dark:bg-surface-container-low px-4 py-2 rounded-full border border-primary-container/50 shadow-sm">
+                            <span class="material-symbols-outlined text-primary filled text-xl">palette</span>
+                            <span class="text-label-md text-primary font-medium">CSS Stylist</span>
+                        </div>
+                        <div class="flex items-center gap-2 bg-white/80 dark:bg-surface-container-low px-4 py-2 rounded-full border border-primary-container/50 shadow-sm">
+                            <span class="material-symbols-outlined text-primary filled text-xl">history_edu</span>
+                            <span class="text-label-md text-primary font-medium">Lifelong Learner</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── SKILLS ─── -->
+    <section class="py-section-gap fade-section" id="skills">
+        <div class="max-w-container-max mx-auto px-4 md:px-margin-desktop">
+            <div class="text-center mb-12 md:mb-section-gap">
+                <h2 class="font-display text-headline-xl text-primary">Peralatan Kreatif Saya</h2>
+                <p class="text-on-surface-variant mt-3 max-w-xl mx-auto">Beberapa teknologi yang sedang saya pelajari dan kuasai.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                <!-- HTML -->
+                <div class="group bg-surface-container-low p-6 rounded-2xl border border-transparent hover:border-primary-container hover:bg-white dark:hover:bg-surface-container hover:shadow-xl transition-all duration-500 polaroid-tilt">
+                    <div class="w-14 h-14 bg-primary-container rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                        <span class="material-symbols-outlined text-primary text-3xl">html</span>
+                    </div>
+                    <h3 class="font-display text-headline-md text-primary mb-1">HTML5</h3>
+                    <p class="text-on-surface-variant text-body-sm">Membangun fondasi web yang kokoh dengan struktur semantik yang tepat.</p>
+                    <div class="skill-bar-track mt-3">
+                        <div class="skill-bar-fill" style="--fill:78%"></div>
+                    </div>
+                </div>
+
+                <!-- CSS -->
+                <div class="group bg-surface-container-low p-6 rounded-2xl border border-transparent hover:border-primary-container hover:bg-white dark:hover:bg-surface-container hover:shadow-xl transition-all duration-500 polaroid-tilt">
+                    <div class="w-14 h-14 bg-primary-container rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                        <span class="material-symbols-outlined text-primary text-3xl">css</span>
+                    </div>
+                    <h3 class="font-display text-headline-md text-primary mb-1">CSS3</h3>
+                    <p class="text-on-surface-variant text-body-sm">Menghidupkan tampilan dengan layout modern, warna, dan tipografi yang cantik.</p>
+                    <div class="skill-bar-track mt-3">
+                        <div class="skill-bar-fill" style="--fill:72%"></div>
+                    </div>
+                </div>
+
+                <!-- Responsive -->
+                <div class="group bg-surface-container-low p-6 rounded-2xl border border-transparent hover:border-primary-container hover:bg-white dark:hover:bg-surface-container hover:shadow-xl transition-all duration-500 polaroid-tilt">
+                    <div class="w-14 h-14 bg-primary-container rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                        <span class="material-symbols-outlined text-primary text-3xl">devices</span>
+                    </div>
+                    <h3 class="font-display text-headline-md text-primary mb-1">Responsive</h3>
+                    <p class="text-on-surface-variant text-body-sm">Memastikan setiap karya tampil sempurna di layar ponsel maupun desktop.</p>
+                    <div class="skill-bar-track mt-3">
+                        <div class="skill-bar-fill" style="--fill:65%"></div>
+                    </div>
+                </div>
+
+                <!-- JS (coming) -->
+                <div class="relative bg-surface-container-low p-6 rounded-2xl border border-dashed border-outline-variant overflow-hidden group opacity-70 grayscale hover:grayscale-0 hover:opacity-100 transition-all duration-500">
+                    <div class="absolute top-3 right-3 bg-primary text-on-primary px-3 py-0.5 rounded-full text-caption font-medium">Soon</div>
+                    <div class="w-14 h-14 bg-outline-variant/20 rounded-xl flex items-center justify-center mb-4">
+                        <span class="material-symbols-outlined text-on-surface-variant text-3xl">javascript</span>
+                    </div>
+                    <h3 class="font-display text-headline-md text-on-surface-variant mb-1">JavaScript</h3>
+                    <p class="text-on-surface-variant text-body-sm">Menambah interaksi dinamis dan logika ke dalam web.</p>
+                    <div class="skill-bar-track mt-3">
+                        <div class="skill-bar-fill" style="--fill:25%"></div>
+                    </div>
+                </div>
+
+                <!-- Git (coming) -->
+                <div class="relative bg-surface-container-low p-6 rounded-2xl border border-dashed border-outline-variant overflow-hidden group opacity-70 grayscale hover:grayscale-0 hover:opacity-100 transition-all duration-500">
+                    <div class="absolute top-3 right-3 bg-primary text-on-primary px-3 py-0.5 rounded-full text-caption font-medium">Soon</div>
+                    <div class="w-14 h-14 bg-outline-variant/20 rounded-xl flex items-center justify-center mb-4">
+                        <span class="material-symbols-outlined text-on-surface-variant text-3xl">account_tree</span>
+                    </div>
+                    <h3 class="font-display text-headline-md text-on-surface-variant mb-1">Git &amp; GitHub</h3>
+                    <p class="text-on-surface-variant text-body-sm">Mengelola versi kode dan berkolaborasi dengan pengembang lain.</p>
+                    <div class="skill-bar-track mt-3">
+                        <div class="skill-bar-fill" style="--fill:20%"></div>
+                    </div>
+                </div>
+
+                <!-- Backend (coming) -->
+                <div class="relative bg-surface-container-low p-6 rounded-2xl border border-dashed border-outline-variant overflow-hidden group opacity-70 grayscale hover:grayscale-0 hover:opacity-100 transition-all duration-500">
+                    <div class="absolute top-3 right-3 bg-primary text-on-primary px-3 py-0.5 rounded-full text-caption font-medium">Soon</div>
+                    <div class="w-14 h-14 bg-outline-variant/20 rounded-xl flex items-center justify-center mb-4">
+                        <span class="material-symbols-outlined text-on-surface-variant text-3xl">database</span>
+                    </div>
+                    <h3 class="font-display text-headline-md text-on-surface-variant mb-1">Backend</h3>
+                    <p class="text-on-surface-variant text-body-sm">Memahami dunia server dan manajemen data yang kompleks.</p>
+                    <div class="skill-bar-track mt-3">
+                        <div class="skill-bar-fill" style="--fill:10%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── JOURNEY ─── -->
+    <section class="py-section-gap bg-surface-container-lowest fade-section" id="journey">
+        <div class="max-w-container-max mx-auto px-4 md:px-margin-desktop">
+            <div class="text-center mb-12 md:mb-section-gap">
+                <h2 class="font-display text-headline-xl text-primary">Langkah Demi Langkah</h2>
+                <p class="text-on-surface-variant mt-3 max-w-xl mx-auto">Perjalanan belajar saya dalam dunia pengembangan web.</p>
+            </div>
+
+            <div class="relative max-w-4xl mx-auto">
+                <!-- Timeline line -->
+                <div class="timeline-line"></div>
+
+                <div class="space-y-10">
+
+                    <!-- Item 1 -->
+                    <div class="relative flex flex-col md:flex-row md:items-start gap-4 md:gap-6 pl-12 md:pl-0">
+                        <div class="absolute left-0 md:relative md:left-auto md:order-1 flex items-center justify-center w-10 h-10 rounded-full bg-primary text-on-primary shadow-md shrink-0 z-10 md:mx-auto">
+                            <span class="material-symbols-outlined text-sm filled">check</span>
+                        </div>
+                        <div class="md:w-[calc(50%-2rem)] md:mr-auto md:order-2 bg-white dark:bg-surface-container-low p-5 rounded-xl border border-primary-container/40 shadow-sm hover:shadow-md transition-shadow">
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+                                <span class="font-display text-primary font-semibold">Mengenal Struktur HTML</span>
+                                <time class="text-caption text-outline text-sm">Jan 2024</time>
+                            </div>
+                            <p class="text-on-surface-variant text-body-sm">Memulai dari nol dengan memahami tag-tag dasar untuk membentuk kerangka situs web.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="relative flex flex-col md:flex-row md:items-start gap-4 md:gap-6 pl-12 md:pl-0">
+                        <div class="absolute left-0 md:relative md:left-auto md:order-1 flex items-center justify-center w-10 h-10 rounded-full bg-primary text-on-primary shadow-md shrink-0 z-10 md:mx-auto">
+                            <span class="material-symbols-outlined text-sm filled">check</span>
+                        </div>
+                        <div class="md:w-[calc(50%-2rem)] md:ml-auto md:order-2 bg-white dark:bg-surface-container-low p-5 rounded-xl border border-primary-container/40 shadow-sm hover:shadow-md transition-shadow">
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+                                <span class="font-display text-primary font-semibold">Membuat Halaman Sederhana</span>
+                                <time class="text-caption text-outline text-sm">Feb 2024</time>
+                            </div>
+                            <p class="text-on-surface-variant text-body-sm">Menyusun proyek pertama: sebuah halaman biografi sederhana menggunakan HTML murni.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="relative flex flex-col md:flex-row md:items-start gap-4 md:gap-6 pl-12 md:pl-0">
+                        <div class="absolute left-0 md:relative md:left-auto md:order-1 flex items-center justify-center w-10 h-10 rounded-full bg-primary text-on-primary shadow-md shrink-0 z-10 md:mx-auto">
+                            <span class="material-symbols-outlined text-sm filled">check</span>
+                        </div>
+                        <div class="md:w-[calc(50%-2rem)] md:mr-auto md:order-2 bg-white dark:bg-surface-container-low p-5 rounded-xl border border-primary-container/40 shadow-sm hover:shadow-md transition-shadow">
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+                                <span class="font-display text-primary font-semibold">Belajar CSS &amp; Warna</span>
+                                <time class="text-caption text-outline text-sm">Mar 2024</time>
+                            </div>
+                            <p class="text-on-surface-variant text-body-sm">Eksperimen dengan palet warna, tipografi, dan model kotak (box model) untuk estetika.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 4 -->
+                    <div class="relative flex flex-col md:flex-row md:items-start gap-4 md:gap-6 pl-12 md:pl-0">
+                        <div class="absolute left-0 md:relative md:left-auto md:order-1 flex items-center justify-center w-10 h-10 rounded-full bg-primary text-on-primary shadow-md shrink-0 z-10 md:mx-auto">
+                            <span class="material-symbols-outlined text-sm filled">sync</span>
+                        </div>
+                        <div class="md:w-[calc(50%-2rem)] md:ml-auto md:order-2 bg-white dark:bg-surface-container-low p-5 rounded-xl border border-primary-container/40 shadow-sm hover:shadow-md transition-shadow">
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+                                <span class="font-display text-primary font-semibold">Layout Modern: Flexbox</span>
+                                <time class="text-caption text-outline text-sm">Apr 2024</time>
+                            </div>
+                            <p class="text-on-surface-variant text-body-sm">Menguasai sistem tata letak yang fleksibel dan efisien menggunakan CSS Flexbox.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 5 (upcoming) -->
+                    <div class="relative flex flex-col md:flex-row md:items-start gap-4 md:gap-6 pl-12 md:pl-0 opacity-60">
+                        <div class="absolute left-0 md:relative md:left-auto md:order-1 flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-high text-outline border-2 border-outline-variant shadow-md shrink-0 z-10 md:mx-auto">
+                            <span class="material-symbols-outlined text-sm">flag</span>
+                        </div>
+                        <div class="md:w-[calc(50%-2rem)] md:mr-auto md:order-2 bg-surface/50 dark:bg-surface-container-low/50 p-5 rounded-xl border border-dashed border-outline-variant">
+                            <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+                                <span class="font-display text-on-surface-variant font-semibold">Responsive Design Mastery</span>
+                                <time class="text-caption text-outline text-sm">Upcoming</time>
+                            </div>
+                            <p class="text-on-surface-variant/60 text-body-sm">Target berikutnya: Mempelajari Media Queries untuk kesempurnaan lintas perangkat.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── SHOWCASE ─── -->
+    <section class="py-section-gap overflow-hidden fade-section" id="showcase">
+        <div class="max-w-container-max mx-auto px-4 md:px-margin-desktop">
+            <div class="text-center mb-12 md:mb-section-gap">
+                <h2 class="font-display text-headline-xl text-primary">Etalase Karya</h2>
+                <p class="text-on-surface-variant mt-3 max-w-xl mx-auto">Beberapa proyek yang telah saya buat selama perjalanan belajar.</p>
+            </div>
+
+            <div class="relative">
+                <div class="overflow-hidden rounded-2xl">
+                    <div class="carousel-track" id="carouselTrack">
+                        <!-- Slide 1 -->
+                        <div class="carousel-slide">
+                            <div class="bg-white dark:bg-surface-container-low p-4 rounded-2xl border border-primary-container/30 shadow-sm group hover:shadow-xl transition-all duration-500">
+                                <div class="aspect-video bg-surface-variant rounded-lg overflow-hidden mb-4 clip-scrapbook-sm">
+                                    <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A clean, minimalist personal profile webpage layout shown on a tablet screen. The design features a large portrait photo on the left and a well-structured biography section on the right. Soft pastel pink accents are used for headings and icons, against a crisp white and light grey background, showcasing precise HTML structure." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcMv35x28J74-oorIv5Sn52NlIub8K_RO_fu-Y0oQPlhsGjapwhgUZRkZRC7qOZpcKOPgigiLi8jdKDJSqPkV-5EgqNEgLnKKyH_jxAYhQ_0FsJrA03XIMXhpeQL4KrtZN_ZDcst8n8mjwa3AjkWIVLH8cMDRR8lDtfYCB_WTgVxRdjZWlZqEcaxN0xvNaCNW0O7AJbkLxc0uK-YLpmfZhQp02wXZbzgSi1CMdMjuwqGUuRs9cu0v94w" />
+                                </div>
+                                <h3 class="font-display text-headline-sm text-primary mb-1">Personal Profile HTML</h3>
+                                <p class="text-on-surface-variant text-body-sm mb-4">Kerangka dasar profil pribadi yang bersih dan mudah dinavigasi.</p>
+                                <button class="w-full py-2.5 bg-primary-container text-on-primary-container rounded-full font-medium hover:bg-primary hover:text-on-primary transition-colors text-sm">
+                                    Preview
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Slide 2 -->
+                        <div class="carousel-slide">
+                            <div class="bg-white dark:bg-surface-container-low p-4 rounded-2xl border border-primary-container/30 shadow-sm group hover:shadow-xl transition-all duration-500">
+                                <div class="aspect-video bg-surface-variant rounded-lg overflow-hidden mb-4 clip-scrapbook-sm">
+                                    <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A sophisticated landing page design for a creative studio, displayed on a desktop monitor. The layout is balanced and spacious, with elegant typography and large, soft-focus imagery. Minimalist navigation and clear call-to-action buttons in soft lavender and pink tones dominate the aesthetic, highlighting advanced CSS styling." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmPQ_SRv02j6aqo1L5vg3uTXoacF2yx3NavTsyDOB1LN0VYSDzimzGhOnIHNI9w8n0BhutdjscjpRrg02w-ItUhBNL6eKJXTSn_ZXFKxDii2XKODAuWEVGoyyXVeUzrjNyXNhYD0vdm9Kt1bwuIB7I8PLdmVX82SNYH28rdQ1ZtITkWV8aXhoZkV_qnPSGsymJc0ZqjJN07cJ_VEEaeshButU7469CnQEo0YFj9JUWFZI2NE8Ac-Xwnw" />
+                                </div>
+                                <h3 class="font-display text-headline-sm text-primary mb-1">Simple Landing Page</h3>
+                                <p class="text-on-surface-variant text-body-sm mb-4">Halaman beranda estetik dengan fokus pada visual yang menenangkan.</p>
+                                <button class="w-full py-2.5 bg-primary-container text-on-primary-container rounded-full font-medium hover:bg-primary hover:text-on-primary transition-colors text-sm">
+                                    Preview
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Slide 3 -->
+                        <div class="carousel-slide">
+                            <div class="bg-white dark:bg-surface-container-low p-4 rounded-2xl border border-primary-container/30 shadow-sm group hover:shadow-xl transition-all duration-500">
+                                <div class="aspect-video bg-surface-variant rounded-lg overflow-hidden mb-4 clip-scrapbook-sm">
+                                    <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A set of responsive user profile cards displayed on multiple devices including a phone, tablet, and laptop. Each card adjusts perfectly to its container size, using flexible layout techniques. The design remains cohesive and elegant across all screens, with consistent pink-tinted shadows and rounded corners." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD70TYW7l3LIBbPNwmuwsNTSfXov0azBB9Bf-SEPRK2n2_tSHVMS3vQVv8JivU3U3vKuPdMMrcIDN1VbEXyMwo222vsE_Q6m2nqbBhHHTU5X-7fM_KPZUyrqdZMsxdKTaRGr_lJm678MrH-dOGcQU95UTn1NbaXApPUFjunYprw79fj4aIjO8zkI_ksqvUE9Q7UgcXVJq13WQmEA-35YcNwfatvzM_DcmhQtV5sINpwHojx1NrDRiPuDQ" />
+                                </div>
+                                <h3 class="font-display text-headline-sm text-primary mb-1">Responsive Card</h3>
+                                <p class="text-on-surface-variant text-body-sm mb-4">Komponen kartu yang beradaptasi dengan cantik di berbagai layar.</p>
+                                <button class="w-full py-2.5 bg-primary-container text-on-primary-container rounded-full font-medium hover:bg-primary hover:text-on-primary transition-colors text-sm">
+                                    Preview
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Controls -->
+                <button id="carouselPrev" class="absolute top-1/2 -left-3 md:-left-5 -translate-y-1/2 w-10 h-10 md:w-12 md:h-12 bg-white dark:bg-surface-container-low rounded-full shadow-lg flex items-center justify-center text-primary hover:scale-110 transition-all duration-300 border border-primary-container/20 hover:shadow-xl" aria-label="Previous">
+                    <span class="material-symbols-outlined text-2xl">chevron_left</span>
+                </button>
+                <button id="carouselNext" class="absolute top-1/2 -right-3 md:-right-5 -translate-y-1/2 w-10 h-10 md:w-12 md:h-12 bg-white dark:bg-surface-container-low rounded-full shadow-lg flex items-center justify-center text-primary hover:scale-110 transition-all duration-300 border border-primary-container/20 hover:shadow-xl" aria-label="Next">
+                    <span class="material-symbols-outlined text-2xl">chevron_right</span>
+                </button>
+
+                <!-- Dots -->
+                <div class="flex justify-center gap-2 mt-6" id="carouselDots">
+                    <button class="w-2.5 h-2.5 rounded-full bg-primary transition-all duration-300" data-index="0"></button>
+                    <button class="w-2.5 h-2.5 rounded-full bg-outline-variant/50 transition-all duration-300" data-index="1"></button>
+                    <button class="w-2.5 h-2.5 rounded-full bg-outline-variant/50 transition-all duration-300" data-index="2"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── GOALS ─── -->
+    <section class="py-section-gap bg-secondary-container/20 fade-section" id="goals">
+        <div class="max-w-container-max mx-auto px-4 md:px-margin-desktop">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-section-gap items-center">
+
+                <div class="space-y-6 order-2 lg:order-1">
+                    <h2 class="font-display text-headline-xl text-primary">Rencana Masa Depan</h2>
+                    <p class="text-body-lg text-on-surface-variant">Belajar tidak pernah berhenti. Berikut adalah fokus utama yang ingin saya taklukkan dalam beberapa bulan ke depan.</p>
+
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-4 p-4 bg-white dark:bg-surface-container-low rounded-xl shadow-sm border border-primary-container/30 hover:shadow-md transition-shadow">
+                            <span class="w-10 h-10 flex items-center justify-center bg-primary-container rounded-lg text-primary font-bold text-sm shrink-0">01</span>
+                            <div>
+                                <h4 class="font-display text-headline-sm text-primary">Mastering JavaScript</h4>
+                                <p class="text-caption text-on-surface-variant">Membangun logika aplikasi yang interaktif.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4 p-4 bg-white dark:bg-surface-container-low rounded-xl shadow-sm border border-primary-container/30 hover:shadow-md transition-shadow">
+                            <span class="w-10 h-10 flex items-center justify-center bg-primary-container rounded-lg text-primary font-bold text-sm shrink-0">02</span>
+                            <div>
+                                <h4 class="font-display text-headline-sm text-primary">UI/UX Design</h4>
+                                <p class="text-caption text-on-surface-variant">Memperdalam pemahaman tentang pengalaman pengguna.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4 p-4 bg-white dark:bg-surface-container-low rounded-xl shadow-sm border border-primary-container/30 hover:shadow-md transition-shadow">
+                            <span class="w-10 h-10 flex items-center justify-center bg-primary-container rounded-lg text-primary font-bold text-sm shrink-0">03</span>
+                            <div>
+                                <h4 class="font-display text-headline-sm text-primary">React Framework</h4>
+                                <p class="text-caption text-on-surface-variant">Meningkatkan produktivitas dengan komponen modern.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quote card -->
+                <div class="relative order-1 lg:order-2">
+                    <div class="absolute inset-0 bg-primary/5 rounded-3xl -rotate-2 hidden lg:block"></div>
+                    <div class="relative polaroid p-6 md:p-10 rounded-3xl border border-outline-variant/30 shadow-xl">
+                        <span class="material-symbols-outlined text-primary text-5xl mb-4 filled">rocket_launch</span>
+                        <blockquote class="font-display text-headline-lg italic text-primary leading-tight">
+                            "Coding is my way to build something beautiful out of thin air."
+                        </blockquote>
+                        <div class="mt-6 flex items-center gap-4">
+                            <div class="w-12 h-12 bg-primary-container rounded-full flex items-center justify-center text-primary font-bold text-sm">
+                                N
+                            </div>
+                            <div>
+                                <p class="font-medium text-primary text-sm">Nathania V. C.</p>
+                                <p class="text-caption text-outline">Student &amp; Developer</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── CONTACT ─── -->
+    <section class="py-section-gap fade-section" id="contact">
+        <div class="max-w-3xl mx-auto px-4 text-center space-y-8">
+            <h2 class="font-display text-headline-xl text-primary">Mari Terhubung!</h2>
+            <p class="text-body-lg text-on-surface-variant max-w-xl mx-auto">Ada ide proyek yang menarik atau hanya ingin bertegur sapa? Saya sangat terbuka untuk berkolaborasi dan belajar hal baru.</p>
+
+            <div class="flex flex-wrap justify-center gap-3">
+                <a href="#" class="flex items-center gap-3 bg-surface-container-low dark:bg-surface-container px-5 py-3 rounded-full hover:bg-primary-container transition-all hover:scale-105 group">
+                    <span class="material-symbols-outlined text-primary text-xl group-hover:scale-110 transition-transform">mail</span>
+                    <span class="text-label-md font-medium">Email</span>
+                </a>
+                <a href="#" class="flex items-center gap-3 bg-surface-container-low dark:bg-surface-container px-5 py-3 rounded-full hover:bg-primary-container transition-all hover:scale-105 group">
+                    <span class="material-symbols-outlined text-primary text-xl group-hover:scale-110 transition-transform">photo_camera</span>
+                    <span class="text-label-md font-medium">Instagram</span>
+                </a>
+                <a href="#" class="flex items-center gap-3 bg-surface-container-low dark:bg-surface-container px-5 py-3 rounded-full hover:bg-primary-container transition-all hover:scale-105 group">
+                    <span class="material-symbols-outlined text-primary text-xl group-hover:scale-110 transition-transform">code</span>
+                    <span class="text-label-md font-medium">GitHub</span>
+                </a>
+                <a href="#" class="flex items-center gap-3 bg-surface-container-low dark:bg-surface-container px-5 py-3 rounded-full hover:bg-primary-container transition-all hover:scale-105 group">
+                    <span class="material-symbols-outlined text-primary text-xl group-hover:scale-110 transition-transform">work</span>
+                    <span class="text-label-md font-medium">LinkedIn</span>
+                </a>
+            </div>
+
+            <a href="#" class="inline-flex items-center gap-3 bg-primary text-on-primary px-10 py-4 rounded-full font-headline-md shadow-lg hover:shadow-2xl hover:scale-105 transition-all duration-300">
+                Contact Me
+                <span class="material-symbols-outlined text-2xl">send</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- ─── FOOTER ─── -->
+    <footer class="w-full py-16 bg-surface-container-low dark:bg-surface-container">
+        <div class="max-w-container-max mx-auto px-4 md:px-margin-desktop">
+            <div class="flex flex-col items-center gap-4 text-center">
+                <div class="font-display text-body-md text-primary font-bold tracking-tight">Nathania Valerie Calista</div>
+                <div class="flex gap-6 text-sm">
+                    <a href="#" class="text-outline hover:text-primary transition-colors">Instagram</a>
+                    <a href="#" class="text-outline hover:text-primary transition-colors">LinkedIn</a>
+                    <a href="#" class="text-outline hover:text-primary transition-colors">Email</a>
+                </div>
+                <div class="text-caption text-outline/70 mt-2">
+                    &copy; 2024 Nathania Valerie Calista. Designed with a touch of scrapbook magic.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ─── SCRIPTS ─── -->
+    <script>
+        // ── Dark mode ── (light mode as default)
+        const themeToggle = document.getElementById('themeToggle');
+        const themeIcon = document.getElementById('themeIcon');
+        // Only dark if explicitly stored as 'dark'
+        const savedTheme = localStorage.getItem('theme');
+        const isDark = savedTheme === 'dark';
+
+        if (isDark) {
+            document.documentElement.classList.add('dark');
+            themeIcon.textContent = 'light_mode';
+        } else {
+            document.documentElement.classList.remove('dark');
+            themeIcon.textContent = 'dark_mode';
+            // If no saved preference, ensure light mode
+            if (!savedTheme) {
+                localStorage.setItem('theme', 'light');
+            }
+        }
+
+        themeToggle.addEventListener('click', () => {
+            const newIsDark = !document.documentElement.classList.contains('dark');
+            document.documentElement.classList.toggle('dark', newIsDark);
+            themeIcon.textContent = newIsDark ? 'light_mode' : 'dark_mode';
+            localStorage.setItem('theme', newIsDark ? 'dark' : 'light');
+        });
+
+        // ── Mobile menu ──
+        const menuToggle = document.getElementById('menuToggle');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const menuIcon = document.getElementById('menuIcon');
+
+        menuToggle.addEventListener('click', () => {
+            const open = mobileMenu.classList.toggle('open');
+            menuIcon.textContent = open ? 'close' : 'menu';
+        });
+
+        // Close on link click
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.remove('open');
+                menuIcon.textContent = 'menu';
+            });
+        });
+
+        // ── Scroll progress ──
+        const progress = document.getElementById('scrollProgress');
+        window.addEventListener('scroll', () => {
+            const scrollTop = window.scrollY;
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const percent = docHeight ? (scrollTop / docHeight) * 100 : 0;
+            progress.style.width = Math.min(percent, 100) + '%';
+        });
+
+        // ── Carousel ──
+        const track = document.getElementById('carouselTrack');
+        const slides = track.querySelectorAll('.carousel-slide');
+        const total = slides.length;
+        const prevBtn = document.getElementById('carouselPrev');
+        const nextBtn = document.getElementById('carouselNext');
+        const dots = document.querySelectorAll('#carouselDots button');
+        let current = 0;
+        let autoplayInterval = null;
+        let itemsPerView = 1;
+
+        function getItemsPerView() {
+            if (window.innerWidth >= 1024) return 3;
+            if (window.innerWidth >= 768) return 2;
+            return 1;
+        }
+
+        function updateCarousel(animate = true) {
+            const perView = getItemsPerView();
+            const max = Math.max(0, total - perView);
+            if (current > max) current = max;
+            if (current < 0) current = 0;
+
+            const offset = -(current * (100 / perView));
+            track.style.transform = `translateX(${offset}%)`;
+
+            // Update dots
+            dots.forEach((dot, i) => {
+                const isActive = i === current;
+                dot.classList.toggle('bg-primary', isActive);
+                dot.classList.toggle('bg-outline-variant/50', !isActive);
+                dot.style.width = isActive ? '20px' : '10px';
+            });
+        }
+
+        function moveCarousel(direction) {
+            const perView = getItemsPerView();
+            const max = Math.max(0, total - perView);
+            current = Math.min(Math.max(current + direction, 0), max);
+            updateCarousel(true);
+            resetAutoplay();
+        }
+
+        function goToSlide(index) {
+            const perView = getItemsPerView();
+            const max = Math.max(0, total - perView);
+            current = Math.min(Math.max(index, 0), max);
+            updateCarousel(true);
+            resetAutoplay();
+        }
+
+        function resetAutoplay() {
+            if (autoplayInterval) {
+                clearInterval(autoplayInterval);
+                autoplayInterval = null;
+            }
+            startAutoplay();
+        }
+
+        function startAutoplay() {
+            if (autoplayInterval) clearInterval(autoplayInterval);
+            autoplayInterval = setInterval(() => {
+                const perView = getItemsPerView();
+                const max = Math.max(0, total - perView);
+                if (current >= max) {
+                    current = 0;
+                } else {
+                    current++;
+                }
+                updateCarousel(true);
+            }, 5000);
+        }
+
+        prevBtn.addEventListener('click', () => moveCarousel(-1));
+        nextBtn.addEventListener('click', () => moveCarousel(1));
+        dots.forEach((dot, i) => {
+            dot.addEventListener('click', () => goToSlide(i));
+        });
+
+        window.addEventListener('resize', () => {
+            const perView = getItemsPerView();
+            const max = Math.max(0, total - perView);
+            if (current > max) current = max;
+            updateCarousel(false);
+        });
+
+        // Init carousel
+        setTimeout(() => {
+            updateCarousel(false);
+            startAutoplay();
+        }, 100);
+
+        // ── Intersection Observer for fade sections ──
+        const fadeSections = document.querySelectorAll('.fade-section');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    // Animate skill bars inside
+                    entry.target.querySelectorAll('.skill-bar-fill').forEach(bar => {
+                        bar.classList.add('animate');
+                    });
+                }
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+        fadeSections.forEach(section => observer.observe(section));
+
+        // ── Smooth anchor scroll ──
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    e.preventDefault();
+                    const offset = 72;
+                    const top = target.getBoundingClientRect().top + window.scrollY - offset;
+                    window.scrollTo({ top, behavior: 'smooth' });
+                }
+            });
+        });
+
+        // ── Navbar background on scroll ──
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 40) {
+                navbar.classList.add('shadow-md');
+            } else {
+                navbar.classList.remove('shadow-md');
+            }
+        });
+
+        // ── Keyboard accessibility for carousel ──
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowLeft') moveCarousel(-1);
+            if (e.key === 'ArrowRight') moveCarousel(1);
+        });
+
+        console.log('✨ Nathania Valerie Calista — Portfolio loaded with love.');
+    </script>
+
+</body>
+
+</html>
